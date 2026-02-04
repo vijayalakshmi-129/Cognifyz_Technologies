@@ -1,0 +1,72 @@
+body{
+    padding:0;
+    margin:0;
+    background: #262626;
+}
+.container{
+    width:100%;
+    height: 535px;
+    
+    left:100px;
+    padding:20px;
+}
+input[type="radio"]{
+    width:175px;
+    height:112px;
+    display:block;
+    -webkit-appearance: none;
+    margin-top: 15px;
+    cursor: pointer;
+}
+input[type="radio"]:checked{
+    border: 2px solid #00baff;
+}
+.display-img{
+    width:750px;
+    height:500px;
+    position:absolute;
+    top:40px;
+    right:180px;
+    background-size: cover;
+    transition-duration: .3s;
+}
+#one{
+    background-image: url(ChristtheRedeemer.jpg);
+    background-size: cover;
+}
+#two{
+    background-image: url(Tajmahal.jpg);
+    background-size: cover;
+}
+#three{
+    background-image: url(Colosseum.webp);
+    background-size: cover;
+}
+#four{
+    background-image: url(MachuPicchu.jpg);
+    background-size: cover;
+}
+#one:checked~.display-img{
+    background-image: url(ChristtheRedeemer.jpg);
+}
+#two:checked~.display-img{
+    background-image: url(Tajmahal.jpg);
+}
+#three:checked~.display-img{
+    background-image: url(Colosseum.webp);
+}
+#four:checked~.display-img{
+    background-image: url(MachuPicchu.jpg);
+}
+#one:checked~.display-img{ 
+    background-image: url(ChristtheRedeemer.jpg); 
+} 
+#two:checked~.display-img{ 
+    background-image: url(Tajmahal.jpg); 
+} 
+#three:checked~.display-img{ 
+    background-image: url(Colosseum.webp); 
+} 
+#four:checked~.display-img{ 
+    background-image: url(MachuPicchu.jpg); 
+}
